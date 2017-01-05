@@ -1,0 +1,42 @@
+### General
+
+* Unify hotkeys
+* hotkeys are modifiable
+
+### Footprint Editor
+
+* pad dialog
+  * auto scale pad visualisation of settings dialog
+* characteristics window
+  * bigger default width (if possible)
+  * datasheet field
+
+
+#### Footprint Wizard
+
+* requires lots of UX-improvements:
+  * selection dialog on first startup
+  * dialog more like altium design (looks intuitive to me)
+  * remove/move information window
+  * size improvements
+  * better reload
+  * loading of external files
+  * load/safe of parameter files
+
+### PCB New
+
+* fix polygon layer (edit dialog, layer selection)
+
+### PCB Calculator
+
+* Add tolerances calculation
+* Auto calculation
+* Default regulators
+* MathML?
+
+### Bitmap2Component
+
+* Silkscreen Layer
+* better visualisation (if possible, standard viewer)
+* KLC complicant (https://gist.github.com/pointhi/30a5845a820d2637de857e38582f7919)
+* Use KiCad default filewriter (it seems it's currently a custom one)
