@@ -10,7 +10,7 @@
 * characteristics window
   * bigger default width (if possible)
   * datasheet field
-
+* mutltiedit
 
 #### Footprint Wizard
 
