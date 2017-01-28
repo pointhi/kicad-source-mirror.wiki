@@ -3,6 +3,10 @@
 * Unify hotkeys
 * hotkeys are modifiable
 
+### Schematic Editor
+
+* Improve BOM creator util (probably using Olivers BOM tool in Mainline includin fancy ui)
+
 ### Footprint Editor
 
 * pad dialog
