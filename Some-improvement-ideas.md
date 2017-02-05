@@ -1,3 +1,8 @@
+### Libraries
+
+* Idea: manage 3d-symbols inside own branch of the .pretty repositories.
+* Add travis and contribution files
+
 ### General
 
 * Unify hotkeys
