@@ -15,7 +15,10 @@
 * characteristics window
   * bigger default width (if possible)
   * datasheet field
-* mutltiedit
+* multiedit
+* selecting a whole pcb track requires uneccessary mouse actions (leftclick on line, 'select simple connection', select line)
+* add preview for 'move exactly' (at least a little image which shows in which direction the footprint would move)
+* strg+track cannot be deselected by Esc
 
 #### Footprint Wizard
 
