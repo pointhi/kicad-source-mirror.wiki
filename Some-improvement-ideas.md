@@ -12,6 +12,7 @@
 ### Schematic Editor
 
 * Improve BOM creator util (probably using Olivers BOM tool in Mainline includin fancy ui)
+* remove some tabs from the options menue, to be more like footprint editor
 
 ### Footprint Editor
 
@@ -39,6 +40,7 @@
 ### PCB New
 
 * fix polygon layer (edit dialog, layer selection)
+* allow more variations of dia/wire sizes
 
 ### PCB Calculator
 
