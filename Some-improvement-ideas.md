@@ -40,7 +40,7 @@
 ### PCB New
 
 * fix polygon layer (edit dialog, layer selection)
-* allow more variations of dia/wire sizes
+* allow more variations of dia/track sizes
 
 ### PCB Calculator
 
