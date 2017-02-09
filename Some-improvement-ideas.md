@@ -8,6 +8,7 @@
 * Unify hotkeys
 * hotkeys are modifiable
 * redirect help page to website, if not found on computer
+* groups/netclasses (like in altium)
 
 ### Schematic Editor
 
