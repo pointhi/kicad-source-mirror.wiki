@@ -26,7 +26,7 @@
 * selecting a whole pcb track requires uneccessary mouse actions (leftclick on line, 'select simple connection', select line)
 * add preview for 'move exactly' (at least a little image which shows in which direction the footprint would move)
 * strg+track cannot be deselected by Esc
-
+* when setting the net of a area, try to show the net's which are connectable in this area (and not only a complete list)
 #### Footprint Wizard
 
 * requires lots of UX-improvements:
