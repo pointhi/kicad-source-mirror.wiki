@@ -40,6 +40,10 @@
   * loading of external files
   * load/safe of parameter files
 
+#### Footprints
+
+* add more capacitor sizes
+
 ### PCB New
 
 * fix polygon layer (edit dialog, layer selection)
