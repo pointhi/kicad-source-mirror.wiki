@@ -43,6 +43,7 @@
 #### Footprints
 
 * add more capacitor sizes
+* switch.lib missing
 
 ### PCB New
 
