@@ -14,6 +14,7 @@
 
 * Improve BOM creator util (probably using Olivers BOM tool in Mainline includin fancy ui)
 * remove some tabs from the options menue, to be more like footprint editor
+* going into specific libraries in compontent selector using the arrow keys doesn't work
 
 ### Footprint Editor
 
