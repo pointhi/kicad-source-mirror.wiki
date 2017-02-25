@@ -30,6 +30,7 @@
 * when setting the net of a area, try to show the net's which are connectable in this area (and not only a complete list)
 * better overview of changes on netlist import (what net's, what footprints,...)
 * add (simple) export dialog for etching
+* allow setting of grid style
 
 #### Footprint Wizard
 
