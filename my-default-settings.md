@@ -4,4 +4,6 @@ EEschema
 
 PcbNew
 
+
+* General Settings -> Center and warp cursor = False
 * Use OpenGL
