@@ -9,6 +9,8 @@
 * hotkeys are modifiable
 * redirect help page to website, if not found on computer
 * groups/netclasses (like in altium)
+* more useful default size of dialogs
+* dialogs can be moved over main window
 
 ### Schematic Editor
 
