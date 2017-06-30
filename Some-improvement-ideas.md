@@ -33,6 +33,7 @@
 * better overview of changes on netlist import (what net's, what footprints,...)
 * add (simple) export dialog for etching
 * allow setting of grid style
+* add option to create better thermal pads (improved stencil cutouts)
 
 #### Footprint Wizard
 
