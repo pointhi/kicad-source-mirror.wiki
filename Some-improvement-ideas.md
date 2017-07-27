@@ -1,12 +1,10 @@
 ### Libraries
 
-* Idea: manage 3d-symbols inside own branch of the .pretty repositories.
-* Add travis and contribution files
+* Add contribution files
 
 ### General
 
 * Unify hotkeys
-* hotkeys are modifiable
 * redirect help page to website, if not found on computer
 * groups/netclasses (like in altium)
 * more useful default size of dialogs
@@ -14,6 +12,8 @@
 
 ### Schematic Editor
 
+* power symbol dialogs includes libraries with no such symbols
+* using ```m``` and then ```tab``` does not work
 * Improve BOM creator util (probably using Olivers BOM tool in Mainline includin fancy ui)
 * remove some tabs from the options menue, to be more like footprint editor
 * going into specific libraries in compontent selector using the arrow keys doesn't work
@@ -33,7 +33,6 @@
 * better overview of changes on netlist import (what net's, what footprints,...)
 * add (simple) export dialog for etching
 * allow setting of grid style
-* add option to create better thermal pads (improved stencil cutouts)
 
 #### Footprint Wizard
 
@@ -49,10 +48,11 @@
 #### Footprints
 
 * add more capacitor sizes
-* switch.lib missing
+* switchs.lib missing
 
 ### PCB New
 
+* supporting ```tab``` on move
 * fix polygon layer (edit dialog, layer selection)
 * allow more variations of dia/track sizes
 
