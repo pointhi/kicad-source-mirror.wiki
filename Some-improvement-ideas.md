@@ -1,6 +1,7 @@
 ### Libraries
 
 * Add contribution files
+* better spice model to simplify/clearify how to add them, and also add them with references to the value
 
 ### General
 
