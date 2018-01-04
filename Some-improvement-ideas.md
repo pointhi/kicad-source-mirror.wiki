@@ -12,11 +12,9 @@
 
 ### Schematic Editor
 
-* power symbol dialogs includes libraries with no such symbols
-* using ```m``` and then ```tab``` does not work
 * Improve BOM creator util (probably using Olivers BOM tool in Mainline includin fancy ui)
 * remove some tabs from the options menue, to be more like footprint editor
-* going into specific libraries in compontent selector using the arrow keys doesn't work
+* going into specific libraries in compontent selector using the arrow keys doesn't work (https://bugs.launchpad.net/kicad/+bug/1741333)
 * remove footprint possible entries if there is not filter specified
 
 ### Footprint Editor
