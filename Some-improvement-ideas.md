@@ -29,7 +29,7 @@
 * multiedit
 * selecting a whole pcb track doesn't work with areas
 * add preview for 'move exactly' (at least a little image which shows in which direction the footprint would move)
-* strg+track cannot be deselected by Esc
+* strg+track cannot be deselected by Esc (https://bugs.launchpad.net/kicad/+bug/1741330)
 * when setting the net of a area, try to show the net's which are connectable in this area (and not only a complete list)
 * better overview of changes on netlist import (what net's, what footprints,...)
 * add (simple) export dialog for etching
