@@ -55,6 +55,7 @@
 * supporting ```tab``` on move
 * fix polygon layer (edit dialog, layer selection)
 * allow more variations of dia/track sizes
+* tree like selection of layers, to enable/disable layers in groups
 
 ### PCB Calculator
 
