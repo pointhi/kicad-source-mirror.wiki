@@ -56,6 +56,7 @@
 * fix polygon layer (edit dialog, layer selection)
 * allow more variations of dia/track sizes
 * tree like selection of layers, to enable/disable layers in groups
+* add 2d svg-pcb viewer and exporter (including package2D repository)
 
 ### PCB Calculator
 
