@@ -15,3 +15,8 @@
 ## File/Plot
 
 * Frame Size should not change when selecting another format
+
+## DRC, layer stackup
+
+* minimum and prefered size
+* import eagle / general DRC rules
