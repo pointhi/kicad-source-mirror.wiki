@@ -6,4 +6,4 @@ various graphic styles which could be adapted:
 
 https://github.com/KiCad/kicad-symbols/pull/608#issuecomment-391143274
 
----
+# pcbnew
