@@ -1,3 +1,7 @@
+### Other CADs (to look onto)
+
+* https://www.flowcad.de/datasheets/FloWare-Description.pdf
+
 ### Libraries
 
 * Add contribution files
