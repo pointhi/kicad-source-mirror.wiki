@@ -14,6 +14,12 @@
 * groups/netclasses (like in altium)
 * more useful default size of dialogs
 * dialogs can be moved over main window
+* Plugin system which supports:
+  * action modules
+  * footprint henerator
+  * color scheme, keybinds
+  * subschematics
+  * templates
 
 ### Schematic Editor
 
@@ -52,7 +58,6 @@
 #### Footprints
 
 * add more capacitor sizes
-* switchs.lib missing
 
 ### PCB New
 
