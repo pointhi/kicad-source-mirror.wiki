@@ -16,7 +16,7 @@
 * dialogs can be moved over main window
 * Plugin system which supports:
   * action modules
-  * footprint henerator
+  * footprint generator
   * color scheme, keybinds
   * subschematics
   * templates
