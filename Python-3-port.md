@@ -24,3 +24,12 @@ $ readelf -s /usr/lib/python2.7/site-packages/_pcbnew.so | grep init_pcbnew
   2885: 0000000000804030 27094 FUNC    GLOBAL DEFAULT   12 init_pcbnew
  98825: 0000000000804030 27094 FUNC    GLOBAL DEFAULT   12 init_pcbnew
 ```
+
+finding the init code
+```bash
+grep -R init_pcbnew ./
+./pcbnew/swig/python_scripting.cpp:extern "C" PyObject* init_pcbnew( void );
+./pcbnew/swig/python_scripting.cpp:extern "C" void init_pcbnew( void );
+./pcbnew/swig/python_scripting.cpp:    swigAddModule( "_pcbnew", init_pcbnew );
+./build/pcbnew/pcbnew_wrap.cxx:#  define SWIG_init    init_pcbnew
+```
