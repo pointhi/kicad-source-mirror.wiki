@@ -23,3 +23,4 @@
 * Multiple hierarchical entities which are connected via a bus (like in Altium)
 * allow specifying default symbol design for hierarchical sheet
 * specifying PCB constraints (diff-pair, cap near IC,...)
+* interactive simulation graphs like in qucs
