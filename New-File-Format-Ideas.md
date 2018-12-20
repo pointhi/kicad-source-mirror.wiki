@@ -24,3 +24,4 @@
 * allow specifying default symbol design for hierarchical sheet
 * specifying PCB constraints (diff-pair, cap near IC,...)
 * interactive simulation graphs like in qucs
+* variants support
