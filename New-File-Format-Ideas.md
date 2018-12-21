@@ -25,3 +25,4 @@
 * specifying PCB constraints (diff-pair, cap near IC,...)
 * interactive simulation graphs like in qucs
 * variants support
+* improved bus <-> net style
