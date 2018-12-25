@@ -7,7 +7,7 @@
 * allow embedding of spice symbols
 * net ties
 * more flexible power Symbol specification
-* every element can have arbitrary key-value Paris
+* every element can have arbitrary key-value Pairs
 * allow specialisation to support atomic parts
 * visual alternatives (IEC, ISO, small/big,...)
 
