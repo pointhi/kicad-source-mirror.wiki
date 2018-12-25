@@ -2,13 +2,13 @@
 
 * Improved ERC capabilities
   * every pin allows multiple modes, which can be selected in schematic
-  * additional constrains: (analog, digital, digital/SDA,... ), voltage range, electrical net (galvanic seperator has two electric independent)
+  * additional constraints: (analog, digital, digital/SDA,... ), voltage range, electrical net (galvanic separator has two electric independent netgroups)
 * multiple subsymbols which are graphically independent
 * allow embedding of spice symbols
 * net ties
 * more flexible power Symbol specification
 * every element can have arbitrary key-value Pairs
-* allow specialisation to support atomic parts
+* allow specialization to support atomic parts
 * visual alternatives (IEC, ISO, small/big,...)
 
   ![](https://i.imgur.com/fizlQOE.png)
@@ -19,7 +19,7 @@
 
 ## Schematic
 
-* Multichannel hirachial sheets ([AD: Multi-Sheet and Multi-Channel Design](https://www.altium.com/documentation/18.0/display/ADES/((Multi-Sheet+and+Multi-Channel+Design))_AD))
+* Multichannel hierarchical sheets ([AD: Multi-Sheet and Multi-Channel Design](https://www.altium.com/documentation/18.0/display/ADES/((Multi-Sheet+and+Multi-Channel+Design))_AD))
   ![](https://www.altium.com/documentation/sites/default/files/resize/wiki_attachments/296859/RepeatSyntax-highlight_AD18_0-900x460.png)
 * Allow grouping of parts/nets ([AD: Defining Net Classes by Area on a Schematic](http://wiki.altium.com/pages/viewpage.action?pageId=37586641))
   ![](http://wiki.altium.com/download/attachments/11763795/BlanketDirective_Highlighting.png?version=1&modificationDate=1246875899716)
