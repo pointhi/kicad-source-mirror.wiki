@@ -5,6 +5,7 @@
   * additional constraints: (analog, digital, digital/SDA,... ), voltage range, electrical net (galvanic separator has two electric independent netgroups)
 * multiple subsymbols which are graphically independent
 * allow embedding of spice symbols
+* embedding of datasheet?
 * net ties
 * more flexible power Symbol specification
 * every element can have arbitrary key-value Pairs
