@@ -2,7 +2,7 @@ https://forum.kicad.info/t/tensorflow-based-autorouter/15844/14
 
 ### General
 
-* (Algorithmic studies on PCB routing)[https://www.ideals.illinois.edu/handle/2142/18367]
+* [Algorithmic studies on PCB routing](https://www.ideals.illinois.edu/handle/2142/18367)
 
 ### Escape Routing
 
