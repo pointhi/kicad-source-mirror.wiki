@@ -1,5 +1,9 @@
 https://forum.kicad.info/t/tensorflow-based-autorouter/15844/14
 
+### General
+
+* (Algorithmic studies on PCB routing)[https://www.ideals.illinois.edu/handle/2142/18367]
+
 ### Escape Routing
 
 * [Length-constrained escape routing of differential pairs](https://www.sciencedirect.com/science/article/pii/S0167926014000571)
