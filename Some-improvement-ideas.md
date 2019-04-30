@@ -13,7 +13,7 @@
 
 ### General
 
-* Unify hotkeys
+* Unify hotkeys (e.g. grab and duplicate on schematic block)
 * redirect help page to website, if not found on computer
 * groups/netclasses (like in altium)
 * more useful default size of dialogs
@@ -31,6 +31,7 @@
 * remove some tabs from the options menue, to be more like footprint editor
 * going into specific libraries in compontent selector using the arrow keys doesn't work (https://bugs.launchpad.net/kicad/+bug/1741333)
 * remove footprint possible entries if there is not filter specified
+* create wire when grab component directly connected to other component
 
 ### Footprint Editor
 
