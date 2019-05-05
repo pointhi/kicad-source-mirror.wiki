@@ -32,6 +32,7 @@
 * going into specific libraries in compontent selector using the arrow keys doesn't work (https://bugs.launchpad.net/kicad/+bug/1741333)
 * remove footprint possible entries if there is not filter specified
 * create wire when grab component directly connected to other component
+* drag wire to bus creates bus unfolding menue and shows bus-connection graphic item (this could lead to the removal of the menue item as well :)
 
 ### Footprint Editor
 
